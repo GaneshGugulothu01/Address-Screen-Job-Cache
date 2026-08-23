@@ -1,0 +1,54 @@
+{
+  "cases": {
+    "sanctioned_direct": {
+      "address": "0x50f224ff2a5dc527a46c5cc9e701cbc72789c9a8",
+      "risk_score": 61,
+      "risk_band": "high",
+      "reason_kinds": [
+        "one_hop"
+      ],
+      "compute_ms": 5.319,
+      "cache_hit_ms": 0.816,
+      "cached_ok": true
+    },
+    "mixer_counterparty": {
+      "address": "0x01c4790734d3c8909bc90dfe5cfa6e15d10892ba",
+      "risk_score": 34,
+      "risk_band": "medium",
+      "reason_kinds": [
+        "one_hop"
+      ],
+      "compute_ms": 2.223,
+      "cache_hit_ms": 3.42,
+      "cached_ok": true
+    },
+    "clean_exchange": {
+      "address": "0xa0b5d1e0a6ca591b8c688c9691456d9345c61b31",
+      "risk_score": 0,
+      "risk_band": "low",
+      "reason_kinds": [],
+      "compute_ms": 4.242,
+      "cache_hit_ms": 1.15,
+      "cached_ok": true
+    }
+  },
+  "duckdb": {
+    "by_tag": [
+      {
+        "tag": "mixer",
+        "transfer_touches": 1,
+        "volume": 8.0
+      },
+      {
+        "tag": "sanctioned",
+        "transfer_touches": 1,
+        "volume": 3.25
+      },
+      {
+        "tag": "exchange",
+        "transfer_touches": 6,
+        "volume": 2.4
+      }
+    ]
+  }
+}
